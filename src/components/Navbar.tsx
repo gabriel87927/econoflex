@@ -66,7 +66,7 @@ const Navbar = () => {
   };
 
   const waHref = "https://wa.me/5592995199578?text=Quero%20ECONOFLEX";
-  const igHref = "https://instagram.com/seu_perfil"; // troque pelo real
+  const igHref = "https://www.instagram.com/redutor_econoflex?igsh=MXdtc3NvaGF4bHYxcw=="; // troque pelo real
 
   return (
     <>
